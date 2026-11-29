@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Sunday, 29 November 2026, 01:59 PM IST` |
-> | ⏳ **Year Progress** | `██████████████████░░ 91.12%` |
-> | 💬 **Quote of the Day** | *“Talk is cheap. Show me the code.” – Linus Torvalds* |
+> | 📅 **Current Date/Time** | `Sunday, 29 November 2026, 11:03 PM IST` |
+> | ⏳ **Year Progress** | `██████████████████░░ 91.23%` |
+> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
 <!-- END_SECTION:live_info -->
 
 ---
