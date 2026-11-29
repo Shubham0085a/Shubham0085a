@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Sunday, 29 November 2026, 12:14 AM IST` |
-> | ⏳ **Year Progress** | `██████████████████░░ 90.97%` |
-> | 💬 **Quote of the Day** | *“Talk is cheap. Show me the code.” – Linus Torvalds* |
+> | 📅 **Current Date/Time** | `Sunday, 29 November 2026, 05:49 AM IST` |
+> | ⏳ **Year Progress** | `██████████████████░░ 91.03%` |
+> | 💬 **Quote of the Day** | *“Programs must be written for people to read, and only incidentally for machines to execute.” – Harold Abelson* |
 <!-- END_SECTION:live_info -->
 
 ---
