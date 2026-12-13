@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Sunday, 13 December 2026, 08:08 AM IST` |
-> | ⏳ **Year Progress** | `██████████████████░░ 94.89%` |
-> | 💬 **Quote of the Day** | *“Simplicity is the soul of efficiency.” – Austin Freeman* |
+> | 📅 **Current Date/Time** | `Sunday, 13 December 2026, 10:45 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 95.06%` |
+> | 💬 **Quote of the Day** | *“Java is to JavaScript what car is to Carpet.” – Chris Heilmann* |
 <!-- END_SECTION:live_info -->
 
 ---
