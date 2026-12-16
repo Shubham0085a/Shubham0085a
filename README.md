@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Wednesday, 16 December 2026, 05:44 PM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 95.82%` |
-> | 💬 **Quote of the Day** | *“In order to be irreplaceable one must always be different.” – Coco Chanel* |
+> | 📅 **Current Date/Time** | `Thursday, 17 December 2026, 03:05 AM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 95.93%` |
+> | 💬 **Quote of the Day** | *“Experience is the name everyone gives to their mistakes.” – Oscar Wilde* |
 <!-- END_SECTION:live_info -->
 
 ---
