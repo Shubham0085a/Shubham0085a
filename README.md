@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Thursday, 17 December 2026, 02:59 PM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 96.07%` |
-> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
+> | 📅 **Current Date/Time** | `Thursday, 17 December 2026, 09:51 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 96.14%` |
+> | 💬 **Quote of the Day** | *“Fix the cause, not the symptom.” – Steve Maguire* |
 <!-- END_SECTION:live_info -->
 
 ---
