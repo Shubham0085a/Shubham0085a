@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Friday, 18 December 2026, 06:48 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 96.25%` |
-> | 💬 **Quote of the Day** | *“Experience is the name everyone gives to their mistakes.” – Oscar Wilde* |
+> | 📅 **Current Date/Time** | `Friday, 18 December 2026, 01:25 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 96.32%` |
+> | 💬 **Quote of the Day** | *“Java is to JavaScript what car is to Carpet.” – Chris Heilmann* |
 <!-- END_SECTION:live_info -->
 
 ---
