@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Friday, 18 December 2026, 01:25 PM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 96.32%` |
-> | 💬 **Quote of the Day** | *“Java is to JavaScript what car is to Carpet.” – Chris Heilmann* |
+> | 📅 **Current Date/Time** | `Friday, 18 December 2026, 08:19 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 96.40%` |
+> | 💬 **Quote of the Day** | *“Talk is cheap. Show me the code.” – Linus Torvalds* |
 <!-- END_SECTION:live_info -->
 
 ---
