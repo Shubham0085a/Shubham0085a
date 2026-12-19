@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Saturday, 19 December 2026, 04:57 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 96.50%` |
-> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
+> | 📅 **Current Date/Time** | `Saturday, 19 December 2026, 10:10 AM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 96.56%` |
+> | 💬 **Quote of the Day** | *“Make it work, make it right, make it fast.” – Kent Beck* |
 <!-- END_SECTION:live_info -->
 
 ---
