@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Sunday, 20 December 2026, 04:22 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 96.77%` |
-> | 💬 **Quote of the Day** | *“Simplicity is the soul of efficiency.” – Austin Freeman* |
+> | 📅 **Current Date/Time** | `Sunday, 20 December 2026, 07:14 AM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 96.80%` |
+> | 💬 **Quote of the Day** | *“Make it work, make it right, make it fast.” – Kent Beck* |
 <!-- END_SECTION:live_info -->
 
 ---
