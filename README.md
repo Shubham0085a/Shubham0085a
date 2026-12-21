@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Monday, 21 December 2026, 06:17 PM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 97.20%` |
-> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
+> | 📅 **Current Date/Time** | `Tuesday, 22 December 2026, 03:04 AM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 97.30%` |
+> | 💬 **Quote of the Day** | *“Experience is the name everyone gives to their mistakes.” – Oscar Wilde* |
 <!-- END_SECTION:live_info -->
 
 ---
