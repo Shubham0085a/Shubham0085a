@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Wednesday, 23 December 2026, 11:04 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 97.66%` |
-> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
+> | 📅 **Current Date/Time** | `Wednesday, 23 December 2026, 06:57 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 97.76%` |
+> | 💬 **Quote of the Day** | *“Programs must be written for people to read, and only incidentally for machines to execute.” – Harold Abelson* |
 <!-- END_SECTION:live_info -->
 
 ---
