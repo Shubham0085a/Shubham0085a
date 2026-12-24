@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Thursday, 24 December 2026, 05:34 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 97.88%` |
-> | 💬 **Quote of the Day** | *“In order to be irreplaceable one must always be different.” – Coco Chanel* |
+> | 📅 **Current Date/Time** | `Thursday, 24 December 2026, 12:42 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 97.96%` |
+> | 💬 **Quote of the Day** | *“Knowledge is power.” – Francis Bacon* |
 <!-- END_SECTION:live_info -->
 
 ---
