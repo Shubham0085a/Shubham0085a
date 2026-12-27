@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Sunday, 27 December 2026, 05:57 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 98.70%` |
-> | 💬 **Quote of the Day** | *“Code is like humor. When you have to explain it, it’s bad.” – Cory House* |
+> | 📅 **Current Date/Time** | `Sunday, 27 December 2026, 12:26 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 98.78%` |
+> | 💬 **Quote of the Day** | *“Knowledge is power.” – Francis Bacon* |
 <!-- END_SECTION:live_info -->
 
 ---
