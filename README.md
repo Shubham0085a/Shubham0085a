@@ -39,9 +39,9 @@
 >
 > | Metric | Value |
 > | :--- | :--- |
-> | 📅 **Current Date/Time** | `Monday, 28 December 2026, 11:11 AM IST` |
-> | ⏳ **Year Progress** | `███████████████████░ 99.04%` |
-> | 💬 **Quote of the Day** | *“Experience is the name everyone gives to their mistakes.” – Oscar Wilde* |
+> | 📅 **Current Date/Time** | `Monday, 28 December 2026, 09:30 PM IST` |
+> | ⏳ **Year Progress** | `███████████████████░ 99.15%` |
+> | 💬 **Quote of the Day** | *“First, solve the problem. Then, write the code.” – John Johnson* |
 <!-- END_SECTION:live_info -->
 
 ---
